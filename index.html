@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colitas Petshop</title>
+     <link rel="stylesheet" href="estilos.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     <link rel="icon" href="img/favicon.png">
+     <script src="jquery-3.7.1.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+    <script>
+      $(document).ready(function(){
+        $(".slider").bxSlider({
+                auto: true,
+                pause: 3000,
+                speed: 600,
+                mode: "fade",
+      });
+      });
+
+    </script>
+</head>
+<body>
+
+<header>
+  <div class="slider">
+      <div class="slide"><img src="imagenes/2002mascotas-1970777.jpg" alt="img1"> </div>
+      <div class="slide"><img src="imagenes/daisy-d-xseaK0kISrI-unsplash.jpg" alt="img2"> </div>
+      <div class="slide"><img src="imagenes/XSC5DFE3C5HKXELGTFEZUU4YBI.png" alt="img3"> </div>
+  </div>
+
+   </header>
+
+   <div id="titulo-animado">Ellos son tu familia, son nuestra prioridad</div>
+
+
+
+<section class="contenedor"> 
+    
+    <div class="columna">
+    <h2>Noticias</h2>
+    <p>Tener mascota durante la infancia fomenta el desarrollo emocional y el bienestar de los niños en múltiples áreas.</p>
+    <img src="imagenes/frases-amor-por-animales-wide_webp.png" class="img-responsive" alt="noticias">
+    </div>
+
+
+    <div class="columna">
+    <h2>Experiencias</h2>
+    <p>Muy buena atención al cliente. Buenas ofertas y gran variedad en dietas especificas y marcas que no suelo encontrar en otras webs o que suelen estar agotadas en otras paginas similares. Sin duda el más feliz: Él</p>
+    <img src="imagenes/regalo.jpg" class="img-responsive" alt="experiencias">
+    </div>
+
+
+    <div class="columna">
+    <h2>Regístrate</h2>
+    <form class="formulario">
+    <label>Nombre:</label>
+    <input type="text" placeholder="Ingresa tu nombre">
+    <label>Email:</label>
+    <input type="email" placeholder="Ingresa tu correo">
+    <button type="submit">Registrarme</button>
+    </form>
+    </div>
+    </section>
+  
+    
+    <footer class="pie">
+
+      <p>© 2025 Colitas Petshop</p> <br>
+      <p>Dirección: Calle Pedro Amargo, SMP, Lima</p>
+      <br>
+                <a href="https://www.twitter.com" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="https://www.facebook.com"target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+
+      </footer>
+    
+    </body>  
+    <script src="scripts.js"></script>
+   
+
+</html>
